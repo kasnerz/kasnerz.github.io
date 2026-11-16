@@ -31,8 +31,8 @@ export const NAV: NavItem[] = [
     label: { en: "AI consultant", cs: "AI konzultant" },
     heading: { en: "I build AI solutions", cs: "Stavím AI řešení" },
     tagline: {
-      en: "consulting and deploying local AI",
-      cs: "konzultuji a nasazuji lokální AI",
+      en: "deploying local AI soluation",
+      cs: "nasazuji lokální AI řešení",
     },
     subtitle: {
       en: "On open-weight AI models.",
