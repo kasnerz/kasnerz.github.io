@@ -66,7 +66,7 @@ export const NAV: NavItem[] = [
     id: "blog",
     label: { en: "Blogger", cs: "Blogger" },
     heading: { en: "I blog", cs: "Píšu blog" },
-    tagline: { en: "blogging about open AI models", cs: "píšu o otevřených AI modelech" },
+    tagline: { en: "blogging on local AI", cs: "píšu o otevřených AI modelech" },
     subtitle: {
       en: "On open-weight AI models.",
       cs: "O otevřených AI modelech.",
